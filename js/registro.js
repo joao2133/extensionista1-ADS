@@ -1,5 +1,5 @@
 /* ==========================================================
-   REGISTRO DE ACESSOS – DigitalPró (Atividade Extensionista II)
+   REGISTRO DE ACESSOS - DigitalPró (Atividade Extensionista II)
    ----------------------------------------------------------
    - Pergunta o nome da pessoa na primeira visita.
    - Guarda o nome no próprio aparelho (localStorage).

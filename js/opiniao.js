@@ -1,5 +1,5 @@
 /* ==========================================================
-   PÁGINA "DÊ SUA OPINIÃO" – mostra o Google Forms de feedback
+   PÁGINA "DÊ SUA OPINIÃO": mostra o Google Forms de feedback
    já com o nome da pessoa preenchido.
    ========================================================== */
 (function () {

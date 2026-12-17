@@ -43,9 +43,9 @@ Abaixo, a representação visual de como as páginas estão interconectadas:
 *   `index.html`: Portal de entrada e apresentação.
 *   `subpags/cursos.html`: Catálogo com filtros inteligentes e busca.
 *   `subpags/ajuda.html`: Central de suporte ao usuário.
-*   `subpags/opiniao.html`: Página de feedback (Google Forms) — *Atividade II*.
-*   `js/registro.js`: Janela de nome e registro de acessos — *Atividade II*.
-*   `js/opiniao.js`: Exibe o formulário de opinião com o nome já preenchido — *Atividade II*.
+*   `subpags/opiniao.html`: Página de feedback (Google Forms) (Atividade II).
+*   `js/registro.js`: Janela de nome e registro de acessos (Atividade II).
+*   `js/opiniao.js`: Exibe o formulário de opinião com o nome já preenchido (Atividade II).
 *   `js/config.js`: Links dos formulários do Google Forms.
 *   `style.css`: Estilização global moderna e responsiva.
 

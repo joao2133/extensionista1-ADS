@@ -2,17 +2,17 @@
    CONFIGURAÇÃO DOS FORMULÁRIOS (Google Forms)
    ----------------------------------------------------------
    Cole aqui os "links pré-preenchidos" dos dois formulários.
-   Como gerar: no Google Forms, menu ⋮ → "Obter link
+   Como gerar: no Google Forms, menu de três pontinhos, opção "Obter link
    pré-preenchido", escreva as palavras indicadas abaixo nas
    perguntas, clique em "Obter link" e depois em "Copiar link".
 
-   1) linkRegistro → formulário "Registro de acessos"
-      Pergunta Nome   → escreva NOME
-      Pergunta Página → escreva PAGINA
-      Pergunta Ação   → escreva ACAO
+   1) linkRegistro = formulário "Registro de acessos"
+      Pergunta Nome   = escreva NOME
+      Pergunta Página = escreva PAGINA
+      Pergunta Ação   = escreva ACAO
 
-   2) linkOpiniao → formulário "Dê sua opinião"
-      Pergunta Nome   → escreva NOME
+   2) linkOpiniao = formulário "Dê sua opinião"
+      Pergunta Nome   = escreva NOME
       (as outras perguntas ficam em branco)
 
    Enquanto os links estiverem vazios, o site funciona
