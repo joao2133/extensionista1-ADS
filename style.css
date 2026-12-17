@@ -306,9 +306,108 @@ nav a:hover, nav a.active { color: var(--primary); }
 }
 
 @media (max-width: 768px) {
-    nav { display: none; } /* Idealmente aqui você teria um menu hambúrguer */
+    /* Menu continua visível no celular: logo em cima, links embaixo */
+    .navbar { height: auto; padding: 12px 0; }
+    .navbar .container { flex-direction: column; gap: 10px; }
+    nav { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px 16px; }
+    nav a { margin-left: 0; font-size: 1rem; padding: 6px 4px; }
+    nav a.btn-ajuda { padding: 8px 18px; }
+    .hero-btns { flex-direction: column; align-items: center; }
     .grid-depoimentos { grid-template-columns: 1fr; }
     .hero-img-box { margin-top: 40px; }
     .stat-box { padding: 20px; }
     .contato-extra { border-radius: 20px; }
+}
+/* ==========================================
+   9. ATIVIDADE EXTENSIONISTA II
+   Registro de acesso, saudação e opinião
+   ========================================== */
+:focus-visible { outline: 3px solid #ff9800; outline-offset: 3px; }
+
+body.sem-rolagem { overflow: hidden; }
+
+/* Barra "Olá, Fulano" */
+.saudacao { background: #e3f2fd; border-bottom: 2px solid var(--primary); }
+.saudacao .container {
+    display: flex; justify-content: space-between; align-items: center;
+    flex-wrap: wrap; gap: 8px 20px; padding-top: 10px; padding-bottom: 10px;
+}
+.saudacao p { font-size: 1.05rem; }
+.btn-trocar {
+    background: white; border: 2px solid var(--primary); color: var(--primary-dark);
+    font-family: inherit; font-size: 0.95rem; font-weight: 600;
+    padding: 8px 16px; border-radius: 50px; cursor: pointer; min-height: 44px;
+}
+.btn-trocar:hover { background: var(--primary); color: white; }
+
+/* Janela "Qual é o seu nome?" */
+.janela-fundo {
+    position: fixed; inset: 0; z-index: 2000;
+    background: rgba(13, 30, 45, 0.75);
+    display: flex; align-items: center; justify-content: center; padding: 20px;
+}
+.janela {
+    background: white; width: 100%; max-width: 480px; max-height: 100%; overflow-y: auto;
+    border-radius: 20px; padding: 35px 30px; text-align: center;
+    box-shadow: 0 20px 50px rgba(0,0,0,0.35); border-top: 8px solid var(--accent);
+}
+.janela-icone { font-size: 3rem; line-height: 1; margin-bottom: 10px; }
+.janela h2 { font-size: 1.8rem; color: var(--primary-dark); margin-bottom: 10px; }
+.sem-quebra { white-space: nowrap; }
+.janela > p { font-size: 1.1rem; }
+.janela-form { margin-top: 20px; text-align: left; }
+.janela-form label { display: block; font-weight: 700; font-size: 1.15rem; margin-bottom: 8px; }
+.janela-form input {
+    width: 100%; font-family: inherit; font-size: 1.3rem; padding: 14px 16px;
+    border: 3px solid #90a4ae; border-radius: 12px; color: var(--text);
+}
+.janela-form input:focus { border-color: var(--primary); outline: none; box-shadow: 0 0 0 4px rgba(33,150,243,0.25); }
+.janela-form input[aria-invalid="true"] { border-color: #c62828; }
+.janela-erro { color: #c62828; font-weight: 600; min-height: 1.6em; margin: 8px 0; }
+.btn-entrar { width: 100%; border: none; cursor: pointer; font-family: inherit; font-size: 1.3rem; }
+.janela-aviso {
+    margin-top: 20px; font-size: 0.9rem !important; color: var(--text-light);
+    background: #f5f7f8; border-radius: 10px; padding: 12px; text-align: left;
+}
+
+/* Botão de opinião na página inicial */
+.cta-final-btns { display: flex; gap: 20px; justify-content: center; align-items: center; flex-wrap: wrap; margin-top: 25px; }
+.cta-opiniao {
+    color: white; font-weight: 700; font-size: 1.1rem; text-decoration: none;
+    border: 3px solid white; border-radius: 10px; padding: 15px 30px; transition: var(--transition);
+}
+.cta-opiniao:hover { background: white; color: var(--text); }
+
+/* Página "Dê sua opinião" */
+.page-content { padding-bottom: 40px; }
+.opiniao-passos {
+    display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px; margin-bottom: 30px;
+}
+.passo {
+    background: white; border-radius: 15px; padding: 20px; box-shadow: var(--shadow);
+    display: flex; align-items: center; gap: 15px; font-size: 1.1rem;
+    border-bottom: 4px solid var(--accent);
+}
+.passo span { font-size: 2rem; }
+.opiniao-form { max-width: 800px; margin: 0 auto; text-align: center; }
+.quadro-formulario {
+    width: 100%; height: 1400px; border: none; border-radius: 15px;
+    background: white; box-shadow: var(--shadow);
+}
+.opiniao-alternativa { margin-top: 25px; font-size: 1.05rem; }
+.opiniao-alternativa .cta-principal { margin-top: 10px; }
+.aviso-config {
+    background: #fff3e0; color: #8a4b00; border: 2px dashed #ff9800;
+    border-radius: 15px; padding: 25px; font-weight: 600;
+}
+
+@media (max-width: 768px) {
+    .saudacao .container { justify-content: center; text-align: center; }
+    .janela { padding: 25px 20px; }
+    .quadro-formulario { height: 1700px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after { animation: none !important; transition: none !important; }
 }

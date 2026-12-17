@@ -1,6 +1,6 @@
-# � DigitalPró - Alfabetização Digital Acessível
+# 🎓 DigitalPró - Alfabetização Digital Acessível
 
-> **Projeto de Atividade Extensionista I**  
+> **Projeto das Atividades Extensionistas I e II**  
 > **Curso:** CST em Análise e Desenvolvimento de Sistemas  
 > **Instituição:** Centro Universitário Internacional UNINTER  
 > **Estudante:** João Pedro de Melo Chaves Silva (RU: 4335743)
@@ -12,7 +12,7 @@
 
 ---
 
-## � Demonstração Online
+## 🌐 Demonstração Online
 Acesse o projeto funcionando clicando no link abaixo:
 ### <a href="https://joao2133.github.io/extensionista1-ADS/" target="_blank">🌐 CLIQUE AQUI PARA ACESSAR O SITE</a>
 
@@ -30,7 +30,7 @@ A plataforma organiza cursos gratuitos da plataforma:
 
 ---
 
-## � Metodologia e Estrutura
+## 🧭 Metodologia e Estrutura
 
 Para garantir a organização do projeto, a estrutura de navegação foi projetada para ser intuitiva e direta:
 
@@ -43,11 +43,35 @@ Abaixo, a representação visual de como as páginas estão interconectadas:
 *   `index.html`: Portal de entrada e apresentação.
 *   `subpags/cursos.html`: Catálogo com filtros inteligentes e busca.
 *   `subpags/ajuda.html`: Central de suporte ao usuário.
+*   `subpags/opiniao.html`: Página de feedback (Google Forms) — *Atividade II*.
+*   `js/registro.js`: Janela de nome e registro de acessos — *Atividade II*.
+*   `js/opiniao.js`: Exibe o formulário de opinião com o nome já preenchido — *Atividade II*.
+*   `js/config.js`: Links dos formulários do Google Forms.
 *   `style.css`: Estilização global moderna e responsiva.
 
 ---
 
-## �️ Tecnologias Utilizadas
+## 🆕 Novidades da Atividade Extensionista II
+
+Na Atividade II a plataforma foi **aplicada junto à comunidade**. Para isso, ganhou:
+
+*   **Janela de boas-vindas ("Qual é o seu nome?")**: na primeira visita, a pessoa digita só o primeiro nome. O site guarda o nome no próprio aparelho e mostra "Olá, Fulano!" no topo. Há também o botão **"Não é você? Trocar nome"**, para quando várias pessoas usam o mesmo computador numa oficina.
+*   **Registro de acessos**: cada página aberta e cada curso clicado são enviados (nome + página + ação) para um Google Forms. A planilha grava sozinha a **data e o horário**, o que forma o fluxo de dados de uso da plataforma.
+*   **Página "Dê sua Opinião"**: um formulário de feedback com perguntas simples, que já vem com o nome da pessoa preenchido.
+*   **Melhorias de acessibilidade (Desenho Universal)**:
+    *   o menu agora aparece no celular (antes ficava escondido);
+    *   o foco do teclado fica bem visível;
+    *   botões e campos são grandes, e o texto da janela é simples;
+    *   as animações respeitam a opção "reduzir movimento" do aparelho;
+    *   as mensagens de erro são lidas por leitores de tela.
+*   **Privacidade (LGPD)**: o site coleta **apenas o primeiro nome** e informa isso na tela. Não pede e-mail, telefone, documento nem senha.
+
+### Como configurar os formulários
+Edite `js/config.js` e cole os **links pré-preenchidos** dos dois Google Forms, como explicado no próprio arquivo. Sem os links, o site funciona normalmente, mas não registra os acessos.
+
+---
+
+## 🛠️ Tecnologias Utilizadas
 
 O projeto foi construído focando em leveza e acessibilidade universal:
 
